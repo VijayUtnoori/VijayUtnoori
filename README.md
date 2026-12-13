@@ -1,6 +1,6 @@
 <h1 style="font-size:48px; font-weight:800;">
   
-👋 Hi, I'm Vijay Utnoori
+###👋 Hi, I'm Vijay Utnoori
 
 Data Analyst | BI Analyst | MIS Executive — Turning raw multi-table datasets into end-to-end data warehouses and actionable KPI dashboards.
 
