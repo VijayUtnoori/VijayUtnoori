@@ -9,7 +9,7 @@
 - <small>🚀 <b>Featured Completed Projects:</b></small>
   - <small><a href="https://github.com/VijayUtnoori/olist-data-engineering-to-insights"><b>Olist Brazilian E-Commerce Data Warehouse & Analytics</b></a> — <i>SQL Server, T-SQL, Power BI, DAX</i></small>
   - <small><a href="https://github.com/VijayUtnoori/customer-acquisition-marketing-attribution-analytics"><b>B2B Wholesale & Retail Marketing Campaign Analytics</b></a> — <i>SQL, Power Query, Power BI, Excel</i></small>
-- <small>🌱 <b>Currently Sharpening:</b> Databricks (Lakehouse & Warehouse), DP-600 & PL-300 Prep, Advanced DAX</small>
+- <small>🌱 <b>Currently Sharpening:</b> Databricks (Lakehouse & Warehouse),PL-300 Prep, Advanced DAX</small>
 
 # 💻 Tech Stack:
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
