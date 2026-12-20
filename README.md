@@ -6,7 +6,7 @@
 Healthcare-Insurance-Claims-Leakage-Denial-Fraud-Risk-Analytics
 - <small>📫 <b>Email:</b> <a href="mailto:vijayutnoori254@gmail.com">vijayutnoori254@gmail.com</a> (Open to Data Analyst / BI / MIS roles)</small>
 - <small>🔭 <b>Currently Building:</b> <b>Supply Chain & Delivery Risk Analytics</b> <i>(Databricks, Medallion Architecture, SQL, Power BI & ML) And </i></small>
-- <small> <b>Currently Building:</b> <b>Healthcare-Insurance-Claims-Leakage-Denial-Fraud-Risk-Analytics</b> <i>(Databricks, Medallion Architecture, SQL, Power BI & ML)</i></small>
+- <small> <b>Healthcare-Insurance-Claims-Leakage-Denial-Fraud-Risk-Analytics</b> <i>(Databricks, Medallion Architecture, SQL, Power BI & ML)</i></small>
 - <small>🚀 <b>Featured Completed Projects:</b></small>
   - <small><a href="https://github.com/VijayUtnoori/olist-data-engineering-to-insights"><b>Olist Brazilian E-Commerce Data Warehouse & Analytics</b></a> — <i>SQL Server, T-SQL, Power BI, DAX</i></small>
   - <small><a href="https://github.com/VijayUtnoori/customer-acquisition-marketing-attribution-analytics"><b>B2B Wholesale & Retail Marketing Campaign Analytics</b></a> — <i>SQL, Power Query, Power BI, Excel</i></small>
